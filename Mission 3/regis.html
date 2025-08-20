@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regis Form</title>
+    <link rel="stylesheet" href="./CSS folder/regis.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+             <img src="./img/Logo videobelajar.svg" alt="Logo Videobelajar">
+        </div>
+    </header>
+    <div class="wrapper">
+        <div class="form-box">
+            <h2>Pendaftaran Akun</h2>
+            <p>Yuk, daftarkan akunmu sekarang juga!</p>
+            <form>
+                <div class="input-box">
+                    <label for="name">Nama lengkap <span class="bintang">*</span></label>
+                    <input type="text" id="name"  required>
+                </div>
+                <div class="input-box">
+                    <label for="email">E-Mail <span class="bintang">*</span></label>
+                    <input type="email" id="email"  required>
+                </div>
+                
+                <div class="input-box">
+                    <label for="no-hp">No. Hp <span class="bintang">*</span></label>
+                    <div class="phone-box">
+                        <input type="image" src="./img/bendera.svg" alt="merah putih "class="img-box">
+                        <select class="no-hp">
+                            <option>+62</option>
+                        </select>
+                        <input type="text" class="no-hp2"  required>
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label for="password">Kata Sandi <span class="bintang">*</span></label>
+                    <input type="password" id="password"  required>
+                    <img src="./img/eye-icon.png" alt="mata" class="mata-1">
+                    
+                    <label for="password" class="psw2">Konfirmasi Kata Sandi <span class="bintang">*</span></label>
+                    <input type="password" id="password"  required>
+                    <img src="./img/eye-icon.png" alt="mata" class="mata-2">
+                </div>
+
+                <a href="#" class="forgot-password">Lupa Password?</a>
+
+                <div class="btn">
+                    <button class="btn1" type="submit">Masuk</button>
+                    <button class="btn2" type="submit">Daftar</button>
+                    <p>atau</p>
+                    <button class="btn3" type="submit"><img src="./img/go.png" alt="gambar google">Masuk dengan Google</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+</body>
+</html>

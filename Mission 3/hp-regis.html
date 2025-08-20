@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Regis</title>
+    <link rel="stylesheet" href="./CSS folder/style-hp.css">
+</head>
+<body id="page-regis">
+    <div class="header">
+        <div class="nav-logo">
+            <img src="./img/Nav Mobile beranda.svg" alt="mobile nav">
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="form-box">
+                <h2>Pendaftaran Akun</h2>
+                <p>Yuk, daftarkan akunmu sekarang juga!</p>
+            <form>
+                <div class="input-box">
+                    <label for="name">Nama Lengkap <span class="bintang">*</span></label>
+                    <input type="text" id="name"  required>
+                </div>
+                <div class="input-box">
+                    <label for="email">E-Mail <span class="bintang">*</span></label>
+                    <input type="email" id="email"  required>
+                </div>
+                <div class="input-box">
+                    <label for="gender">Jenis Kelamin <span class="bintang">*</span></label>
+                    <select name="#" id="gender" class="gender">
+                        <option value="">Laki - laki</option>
+                        <option value="">Perempuan</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label for="no-hp">No Hp <span class="bintang">*</span></label>
+                    <div class="phone-box">
+                        <input type="text" src="./img/bendera.svg" class="bendera">
+                        <select name="#" id="no-hp" class="no-hp">
+                            <option>+62</option>
+                        </select>
+                        <input type="text" id="no-hp"  required class="no-hp2">
+                    </div>
+                </div>
+                <div class="input-box">
+                    <label for="psw">Kata Sandi <span class="bintang">*</span></label>
+                    <input type="password" id="psw"  required>
+                    <img src="./img/eye-icon.png" alt="eye-icon" class="eye">
+                </div>
+                <div class="input-box">
+                    <label for="psw">Kata Sandi <span class="bintang">*</span></label>
+                    <input type="password" id="psw"  required>
+                    <img src="./img/eye-icon.png" alt="eye-icon" class="eye2">
+                </div>
+                <div class="forget-pwd">
+                    <a href="#">Lupa Password?</a>
+                </div>
+                <div class="btn1">
+                    <button type="submit"><p>Masuk</p></button>
+                </div>
+                <div class="btn2">
+                    <button type="submit"><p>Daftar</p></button>
+                </div>
+                <div class="p-text">
+                    <p>atau</p>
+                </div>
+                <div class="btn3">  
+                    <button type="submit">
+                    <img src="./img/google-icon.png" alt="google-icon">
+                    Masuk dengan Google
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

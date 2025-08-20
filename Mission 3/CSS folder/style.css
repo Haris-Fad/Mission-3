@@ -1,0 +1,209 @@
+/* poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* DM Sans */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    height: 1.024px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: snow;
+
+}
+
+header {
+    width: 1440px;
+    height: 80px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    border-bottom: 1px solid #3A35411F;
+    background-color: #fff;
+    padding: 12px 120px 12px 120px;
+}
+
+
+.logo img {
+    width: 193.03024291992188;
+    height: 30.080001831054688;
+}
+
+.wrapper {
+    width: 590px;
+    width: 617px;
+    position: relative;
+    padding: 36px;
+    background: #fff;
+    backdrop-filter: blur(20px);
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-box h2 {
+    width: 525px;
+    height: 45px;
+    font-family: 'Poppins';
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #222325;
+    text-align: center;
+    margin: 0 29px 10px 36px;
+    margin-bottom: 10p;
+}
+
+.form-box p {
+    font-family: 'DM Sans';
+    font-size: 1em;
+    font-weight: 500;
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    margin-bottom: 36px;
+    color: #333333AD;
+}
+
+.input-box label {
+    width: 48px;
+    height: 22px;
+    position: relative;
+    font-family: 'DM Sans';
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    margin: 16px 36px 4px 36px;
+    color: #4A505C;
+}
+
+.input-box label .bintang {
+    color: #F64920;
+}
+
+.input-box input {
+    width: 518px;
+    height: 48px;
+    border-radius: 5px;
+    outline: none;
+    padding: 4px 10px;
+    border: 1px solid #F1F1F1;
+    margin: 4px 36px 16px 36px;
+    font-size: 1em;
+    background: transparent;
+}
+
+.input-box img {
+    display: inline-block;
+    width: 22px;
+    height: 19px;
+    position: absolute;
+    right: 10%;
+    top: 44.5%;
+}
+
+.forgot-password {
+    display: flex;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    font-family: 'DM Sans';
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+    justify-content: right;
+    margin: 0px 36px 24px 0;
+    color: #4A505C;
+}
+
+.btn button {
+    width: 518px;
+    height: 42px;
+    border-radius: 10px;
+    margin-left: 36px;
+}
+
+.btn1,
+.btn2,
+.btn3 {
+    padding: 10px;
+    cursor: pointer;
+    font-family: 'DM Sans';
+    font-size: 1em;
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    border: none;
+}
+
+.btn1 {
+    background: #3ECF4C;
+    color: #fff;
+}
+
+.btn2 {
+    background-color: #E2FCD9CC;
+    color: #3ECF4C;
+    margin-top: 16px;
+}
+
+.btn p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'DM Sans';
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 24px;
+    color: #4A505C;
+}
+
+.btn p::before {
+    content: '';
+    border: 1px solid #F1F1F1;
+    width: 40%;
+    margin-right: 5px;
+}
+
+.btn p::after {
+    content: '';
+    border: 1px solid #F1F1F1;
+    width: 40%;
+    margin-left: 5px;
+}
+
+.btn3 {
+    background: #fff;
+    text-align: center;
+    border: 1px solid #F1F1F1;
+    color: #4A505C;
+    font-family: 'DM Sans';
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+}
+
+.btn img {
+    position: relative;
+    width: 18px;
+    margin-right: 10px;
+    bottom: -3px;
+    text-align: center;
+}
